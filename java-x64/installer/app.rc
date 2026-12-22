@@ -1,0 +1,22 @@
+1 ICON "../src/main/resources/assets/logo.ico"
+1 VERSIONINFO
+ FILEVERSION 0,1,0,1
+ PRODUCTVERSION 0,1,0,1
+ FILEOS 0x40004
+ FILETYPE 0x1
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040c04b0"
+  BEGIN
+   VALUE "FileDescription", "SHAWARMA +213 Java J001 - Validation"
+   VALUE "FileVersion", "0.1.0.1"
+   VALUE "ProductName", "SHAWARMA +213 Java"
+   VALUE "ProductVersion", "0.1 J001"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x040c, 1200
+ END
+END

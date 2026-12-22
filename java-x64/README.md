@@ -1,0 +1,7 @@
+# SHAWARMA +213 Java — J001 (version de validation)
+Projet Java indépendant de C++ B020. Java 21 LTS, JavaFX 21.0.13, CSS, SQLite-JDBC 3.53.4.0, Python facultatif. Windows 10/11 x64 (à valider sur i5 réel).
+**Installer uniquement pour essais.** Exécuter Setup-SHAWARMA213-Java-FoodGlass-J001-R4-x64.exe avec Windows 64 bits. Aucune connexion Internet ni installation de Java supplémentaire. La version C++ n'est pas modifiée. La base Java J001 est créée dans %LOCALAPPDATA%\Shawarma213-Java-TEST-J001\caisse.db. Aucun mot de passe ou ticket réel inclus.
+Utiliser Admin au premier accès pour créer son propre mot de passe à 8 caractères minimum. Vendeur démarre directement, rôle Admin protégé. Configurer l'imprimante et tester sans encaisser avant activation automatique. Tiroir non activé.
+Construction : `mvn clean compile javafx:run` depuis un JDK 21, ou suivre le script BUILD.sh avec les dépendances locales. Code Java, CSS, 21 photos, outils Python, tests de validation et scripts installeur sont fournis. Exécuter les tests Smoke et VisualSmoke en environnement de test.
+Version J001 : cœur Java, écrans Caisse/Attente/Journal/Stock/Achats/Bilan/Clôture/Produits/Recettes/Réglages/Sauvegarde/Périphériques/À propos, impression via Java2D (non confirmée physiquement). Les étapes suivantes comprennent les tests de toutes les actions sur Windows réel, sécurisation et ergonomie, mesure performance, finalisation des rapports et compatibilité imprimante.
+L'installeur n'est pas signé et la version n'est pas certifiée pour la production.
