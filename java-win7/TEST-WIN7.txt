@@ -1,0 +1,54 @@
+OK 21 produits
+OK total catalogue 11300
+OK vendeur personnalisé
+OK acces stock refusé vendeur
+OK panier 1550 DA
+OK attente
+OK encaissement et monnaie
+OK idempotence paiement
+OK journal
+OK bidons 20L
+OK crédit 200
+OK règlement sans stock double
+OK sauvegarde
+OK ancien mot de passe refusé
+OK nouveau mot de passe
+OK persistance
+OK prix bouton, un seul ajout
+OK Sandwichs & Tacos 8 photos transparentes
+OK Poutines 2 photos transparentes
+OK Box & Plats 6 photos transparentes
+OK Suppléments 5 photos transparentes
+OK bouton lampe/lune
+OK F1 Caisse
+OK F2 Journal
+OK F3 Stock
+OK F4 Achats
+OK F5 Attente
+OK F6 Réglages
+OK F10 Bilan
+OK F12 mode nuit
+OK F12 mode clair
+OK F11 plein écran
+OK F11 retour fenêtre
+OK bouton prix
+OK F9 mise en attente
+OK F5 commandes en attente
+OK F7 annulation confirmée
+OK F8 encaissement 350 DA
+OK navigation icône Journal
+OK navigation icône Stock
+OK navigation icône Achats
+OK navigation icône Attente
+OK navigation icône Réglages
+OK navigation icône Bilan
+OK navigation icône Caisse
+OK focus icône Caisse
+OK flèche bas
+OK flèche haut
+OK Tab focus suivant
+OK Shift+Tab focus précédent
+OK Entrée active icône
+OK Échap retour Caisse
+OK vendeur ne peut pas ouvrir Journal avec F2
+OK 12 touches F, Tab, Shift+Tab, navigation, restrictions vendeur
